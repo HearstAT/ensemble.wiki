@@ -2,8 +2,8 @@
 - [[Requirements]]
 - [[Install]]
     - [Manual](Install#manual)
-    - [Rake](#rake)
-    - [Cloudformation](#cloudformation)
+    - [Rake](Install#rake)
+    - [Cloudformation](Install#cloudformation)
 - [[Usage]]
 - [[Development]]
 - [[Troubleshooting]]
