@@ -1,6 +1,6 @@
-Welcome to the ensemble wiki!
-
 ## What is Ensemble?
+
+Welcome to the ensemble wiki!
 
 Ensemble is a multi-service/account data aggregator and dashboard provider
 
