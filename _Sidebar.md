@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Requirements]]
 - [[Install]]
-    - [[Install#manual]]
+    - [Manual](Install#manual)
     - [Rake](#rake)
     - [Cloudformation](#cloudformation)
 - [[Usage]]
