@@ -6,4 +6,5 @@
     - [Cloudformation](Install#cloudformation)
 - [[Usage]]
 - [[Development]]
+- [[Diagrams]]
 - [[Troubleshooting]]
