@@ -48,7 +48,7 @@
 - Filename: `docker-compose.yml`
   - [Example Compose File](examples/docker-compose.yml)
   - [Example Env File](examples/docker.env)
-  - Example if building image
+- Example if building image
 ```yaml
 version: '2'
 
